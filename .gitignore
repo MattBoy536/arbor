@@ -1,0 +1,20 @@
+node_modules/
+
+# Données locales (forêt, agenda, todo, docs, PID, port)
+data/
+
+# Builds
+dist/
+
+# Logs et bases locales
+*.log
+*.pid
+*.port
+.freebuff/
+
+# Métadonnées d'agents / configuration locale
+.commandcode/
+
+# Système
+.DS_Store
+Thumbs.db
